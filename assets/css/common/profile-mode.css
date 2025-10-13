@@ -3,6 +3,7 @@
     display: flex;
     justify-content: left;
 }
+
 .main .profile {
     align-items: center;
     min-height: calc(100vh - var(--footer-height) - (var(--gap) * 2));
@@ -42,6 +43,11 @@
     padding: 0 8px;
 }
 
+.button {
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
 .button:hover {
-    background: var(--lightcolor);
+    background: rgba(79, 156, 196, 0.5);
+    color: #ffffff;
 }

@@ -1,3 +1,18 @@
+# Adding new papers
+
+For updating the bibliography of the publication you have to install this parser.
+
+```bash
+pip install bibtexparser
+```
+
+Then place the publication.bib file in the root path of this directory. Then run the following python script
+
+```
+python3 tools/generate_publications.py
+```
+This will create a json file publications.json from the publications.bib, which will help correctly display the publications in the research section.
+
 # Minimalist Hugo Template for Academic Websites
 
 This repository contains a [Hugo](https://github.com/gohugoio/hugo) template to create a personal academic website. The template uses the [PaperMod theme](https://github.com/adityatelange/hugo-PaperMod) but modifies it in various ways to be more minimalist and better suited for academic websites. The website is hosted on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).

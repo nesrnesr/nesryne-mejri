@@ -1,0 +1,21 @@
+[
+    {
+        "period": "2021–2025",
+        "title": "Unsupervised multi-type explainable deepFAKE detection (UNFAKE)",
+        "amount": "€184k",
+        "source": [
+            {
+                "name": "Industrial Fellowship (FNR)",
+                "url": "https://www.fnr.lu/funding-instruments/industrial-fellowships/"
+            },
+            {
+                "name": "POST Luxembourg",
+                "url": "https://www.post.lu"
+            }
+        ],
+        "links": {
+            "site": "https://www.fnr.lu/results-industrial-fellowship-2021-2-call/"
+        },
+        "description": "The recent emergence of artificial intelligence (AI) generated visual content, known as deepfakes, has given rise to substantial concerns about the potential misuse of this technology. These AI techniques allow the generation of various types of facial manipulations, some of which are nowadays normalised due to social media platforms. As a result, deepfakes can have several creative applications in entertainment, education and movie post-production. Nevertheless, their abuse can cascade from fraud, impersonation and psychological harm at the individual level to the erosion of trust in digital media at the societal level. Within this context, many efforts have been put in detecting forged videos, for example, to detect whether someone’s face has been replaced. However, these approaches remain limited as they only identify one type of deepfake at a time.\n\nTherefore, the goal of UNFAKE is to develop a novel AI-based deepfake detection solution capable of producing an explainable prediction regardless of the encountered facial manipulation type. The proposed solution will benefit from recent computer vision and AI advances and will only require using non-manipulated videos. Furthermore, UNFAKE also aims to develop a solution that complies with real-life constraints such as portability across devices with different specifications. All of the research and developments conducted within this project will be done in close collaboration with POST, based in Luxembourg."
+    }
+]

@@ -1,5 +1,5 @@
-baseURL: "https://pascalmichaillat.org/hugo-website/" 
-title: Moritz-Maria von Igelfeld
+baseURL: "https://nesryne-mejri.github.io" 
+title: Nesryne Mejri
 theme: PaperMod
 
 enableInlineShortcodes: true
@@ -12,27 +12,28 @@ taxonomies:
 
 menu:
     main:
-        - name: Books
-          url: books/
-          weight: 5 
-        - name: Papers
-          url: papers/
-          weight: 2
-        - name: Courses
-          url: courses/
+        - name: About Me
+          url: about_me/
+          weight: 1
+        - name: Research
+          url: research/
+          weight: 2 
+        - name: Teaching
+          url: teaching/
           weight: 3
-        - name: Data
-          url: data/
+        - name: Outreach
+          url: outreach/
           weight: 4 
-        - name: Blog
-          url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-          weight: 6
+        - name: CV
+          url: Nesryne_Mejri_CV.pdf
+          weight: 5
+
 
 params:
     description: "This website hosts Moritz-Maria von Igelfeld's research papers, books, course materials, data, curriculum vitae, and contact information."
-    author: Moritz-Maria von Igelfeld
+    author: Nesryne Mejri
     # googleAnalyticsID: "G-XXXXX"
-    DateFormat: "January 2006"
+    DateFormat: "October 2025"
     defaultTheme: light
     hideFooter: false
     disableThemeToggle: true
@@ -44,7 +45,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: ["books","courses","papers","data"]
+    MainSections: ["research","about_me","teaching","outreach"]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -54,50 +55,62 @@ params:
     math: true
     profileMode:
           enabled: true
-          title: Professor Dr von Igelfeld
-          subtitle: "I am a Professor in the Institute of Romance Philology at the University of Regensburg, Germany. My research focuses on Portuguese irregular verbs. I was a doctoral student of Professor Dr Dieter Vogelsang in Munich, and later a second assistant of Professor Walter Schoeffler-Henschell at the University of Wiesbaden."
-          imageUrl: "picture.jpeg"
+          title: Nesryne Mejri
+          subtitle: "I am a postdoctoral researcher at the <strong style='color:#4f9cc4;'><a href='https://www.uni.lu/snt-en/research-groups/cvi2/' target='_blank' rel='noopener noreferrer' style='color:#4f9cc4;'>Computer Vision, Imaging and Machine Intelligence (CVI²)</a></strong> research group of the <strong style='color:#4f9cc4;'><a href='https://www.uni.lu/' target='_blank' rel='noopener noreferrer' style='color:#4f9cc4;'>University of Luxembourg</a></strong>, within the <strong style='color:#4f9cc4;'><a href='https://www.uni.lu/snt-en/' target='_blank' rel='noopener noreferrer' style='color:#4f9cc4;'>Interdisciplinary Centre for Security, Reliability and Trust (SnT)</a></strong>.<br><br>I completed my Ph.D. in the same group in collaboration with <strong style='color:#4f9cc4;'><a href='https://www.post.lu/en' target='_blank' rel='noopener noreferrer' style='color:#4f9cc4;'>POST Luxembourg</a></strong> and am currently continuing my research under the supervision of <strong style='color:#4f9cc4;'><a href='https://scholar.google.com/citations?user=WBmJVSkAAAAJ&hl' target='_blank' rel='noopener noreferrer' style='color:#4f9cc4;'>Prof. Djamila Aouada</a></strong> with the support of <strong style='color:#4f9cc4;'><a href='https://scholar.google.com/citations?user=gQjuVcEAAAAJ&hl' target='_blank' rel='noopener noreferrer' style='color:#4f9cc4;'>Prof. Enjie Ghorbel</a></strong>.<br><br>My research focuses on computer vision and deep learning for media forensics applications, with particular emphasis on unsupervised anomaly detection, deepfake detection, and visual forgery detection."
+          imageUrl: "ness3.png"
           imageWidth: 160
           imageHeight: 160
           buttons:
-            - name: Papers
-              url: papers/
-            - name: Data
-              url: data/
-            - name: Books
-              url: books/
-            - name: Courses
-              url: courses/
-            - name: Tags
-              url: tags/
-            - name: Archive
-              url: archive/
-            - name: Blog
-              url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
+            - name: About Me
+              url: about_me/
+            - name: Research
+              url: research/
+            - name: Teaching
+              url: teaching/
+            - name: Outreach
+              url: outreach/
+            - name: CV
+              url: Nesryne_Mejri_CV.pdf
+            # - name: Join CVI²!
+            #   url: https://recruitment.uni.lu/en/index.html?LOV52=All&SUBDEPT2=All&LOV53=All&keywords=djamila+aouada&Resultsperpage=50&srcsubmit=Search&statlog=1&ID=QMUFK026203F3VBQB7V7VV4S8&mask=karriereseiten&LG=UK
+            #   params:
+            #     newTab: true
+            #   url: tags/
+            # - name: Archive
+            #   url: archive/
+            # - name: Blog
+            #   url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
 
     socialIcons:
-        - name: CV
-          url: cv.pdf
-        - name: Email
-          url: mailto:igelfeld@regensburg.edu
-        - name: Zoom
-          url: https://www.zoom.us/my/igelfeld
-        - name: Location
-          url: location/
-        - name: Office Hours
-          url: officehours/
+        # - name: CV
+        #   url: cv.pdf
+
+        # - name: Zoom
+        #   url: https://www.zoom.us/my/igelfeld
+        # - name: Location
+        #   url: location/
+        # - name: Office Hours
+        #   url: officehours/
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/nmejri/
         - name: Google Scholar
-          url: https://scholar.google.com/citations?user=cL23w-4AAAAJ
+          url: https://scholar.google.com/citations?user=0iQcMBQAAAAJ&hl
+        - name: ORCID
+          url: https://orcid.org/0000-0002-0541-1234
+        - name: ResearchGate
+          url: https://www.researchgate.net/profile/Nesryne-Mejri
+        # - name: Email
+        #   url: mailto:nesryne.mejri@uni.lu
         - name: GitHub
-          url: https://github.com/pmichaillat
-        - name: Substack
-          url: https://pmichaillat.substack.com
-        - name: YouTube
-          url: https://www.youtube.com/@pmichaillat
-        - name: Twitter
-          url: https://x.com/pmichaillat
+          url: https://github.com/nesrnesr
+        # - name: Substack
+        #   url: https://pmichaillat.substack.com
+        # - name: YouTube
+        #   url: https://www.youtube.com/@pmichaillat
+        # - name: Twitter
+        #   url: https://x.com/nesrmej
         - name: Bluesky
-          url: https://bsky.app/profile/pmichaillat.bsky.social
+          url: https://bsky.app/profile/nesmej.bsky.social
 
     assets:
         disableScrollBarStyle: true
@@ -105,7 +118,7 @@ params:
         hiddenInList: false
         hiddenInSingle: true
     label:
-      text: "Moritz-Maria von Igelfeld"
+      text: "Nesryne Mejri"
       icon: favicon.ico
       iconHeight: 18
 

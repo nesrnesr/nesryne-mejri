@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Energy-aware scheduling of malleable HPC applications using a Particle Swarm optimised greedy algorithm",
+    "authors": "Dupont, Briag and Mejri, Nesryne and Da Costa, Georges",
+    "venue": "Sustainable Computing: Informatics and Systems",
+    "year": "2020",
+    "doi": "",
+    "pages": "100447",
+    "slug": "2020-energy-aware-scheduling-of-malleable-hpc-applications-using-"
+  },
+  {
+    "title": "Leveraging high-frequency components for deepfake detection",
+    "authors": "Mejri, Nesryne and Papadopoulos, Konstantinos and Aouada, Djamila",
+    "venue": "2021 IEEE 23rd International Workshop on Multimedia Signal Processing (MMSP)",
+    "year": "2021",
+    "doi": "",
+    "pages": "1--6",
+    "slug": "2021-leveraging-high-frequency-components-for-deepfake-detection"
+  },
+  {
+    "title": "Untag: Learning generic features for unsupervised type-agnostic deepfake detection",
+    "authors": "Mejri, Nesryne and Ghorbel, Enjie and Aouada, Djamila",
+    "venue": "ICASSP 2023-2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": "2023",
+    "doi": "",
+    "pages": "1--5",
+    "slug": "2023-untag-learning-generic-features-for-unsupervised-type-agnost"
+  },
+  {
+    "title": "Multi-label deepfake classification",
+    "authors": "Singh, Inder Pal and Mejri, Nesryne and Nguyen, Van Dat and Ghorbel, Enjie and Aouada, Djamila",
+    "venue": "2023 IEEE 25th International Workshop on Multimedia Signal Processing (MMSP)",
+    "year": "2023",
+    "doi": "",
+    "pages": "1--5",
+    "slug": "2023-multi-label-deepfake-classification"
+  },
+  {
+    "title": "LAA-Net: Localized Artifact Attention Network for Quality-Agnostic and Generalizable Deepfake Detection",
+    "authors": "NGUYEN, Dat and MEJRI, Nesryne and SINGH, Inder Pal and KULESHOVA, Polina and ASTRID, Marcella and KACEM, Anis and GHORBEL, Enjie and AOUADA, Djamila",
+    "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": "2024",
+    "doi": "10.1109/CVPR52733.2024.01647",
+    "pages": "17395-17405",
+    "slug": "2024-laa-net-localized-artifact-attention-network-for-quality-agn"
+  },
+  {
+    "title": "Facial Region-Based Ensembling for Unsupervised Temporal Deepfake Localization",
+    "authors": "Mejri, Nesryne and Chernakov, Pavel and Kuleshova, Polina and Ghorbel, Enjie and Aouada, Djamila",
+    "venue": "2024 IEEE International Conference on Multimedia and Expo (ICME)",
+    "year": "2024",
+    "doi": "",
+    "pages": "1--6",
+    "slug": "2024-facial-region-based-ensembling-for-unsupervised-temporal-dee"
+  },
+  {
+    "title": "Unsupervised anomaly detection in time-series: An extensive evaluation and analysis of state-of-the-art methods",
+    "authors": "Mejri, Nesryne and Lopez-Fuentes, Laura and Roy, Kankana and Chernakov, Pavel and Ghorbel, Enjie and Aouada, Djamila",
+    "venue": "Expert Systems with Applications",
+    "year": "2024",
+    "doi": "",
+    "pages": "124922",
+    "slug": "2024-unsupervised-anomaly-detection-in-time-series-an-extensive-e"
+  },
+  {
+    "title": "DAVINCI: A Single-Stage Architecture for Constrained CAD Sketch Inference",
+    "authors": "Karadeniz, Ahmet Serdar and Mallis, Dimitrios and Mejri, Nesryne and Cherenkova, Kseniya and Kacem, Anis and Aouada, Djamila",
+    "venue": "",
+    "year": "2024",
+    "doi": "",
+    "pages": "",
+    "slug": "2024-davinci-a-single-stage-architecture-for-constrained-cad-sket"
+  },
+  {
+    "title": "Picasso: A feed-forward framework for parametric inference of cad sketches via rendering self-supervision",
+    "authors": "Karadeniz, Ahmet Serdar and Mallis, Dimitrios and Mejri, Nesryne and Cherenkova, Kseniya and Kacem, Anis and Aouada, Djamila",
+    "venue": "2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+    "year": "2025",
+    "doi": "",
+    "pages": "6475--6484",
+    "slug": "2025-picasso-a-feed-forward-framework-for-parametric-inference-of"
+  },
+  {
+    "title": "When Unsupervised Domain Adaptation meets One-class Anomaly Detection: Addressing the Two-fold Unsupervised Curse by Leveraging Anomaly Scarcity",
+    "authors": "Mejri, Nesryne and Ghorbel, Enjie and Kacem, Anis and Chernakov, Pavel and Foteinopoulou, Niki and Aouada, Djamila",
+    "venue": "arXiv preprint arXiv:2502.21022",
+    "year": "2025",
+    "doi": "",
+    "pages": "",
+    "slug": "2025-when-unsupervised-domain-adaptation-meets-one-class-anomaly-"
+  }
+]
